@@ -137,7 +137,7 @@ Saturday       1 commits  █░░░░░░░░░░░░░░░░░
 Sunday         0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 ```
 
-<sub>Public commits · KST (UTC+9) · 36 commits · Updated 2026-11-30</sub>
+<sub>Public commits · KST (UTC+9) · 36 commits · Updated 2026-12-02</sub>
 
 <details>
 <summary>집계 기준</summary>
@@ -168,13 +168,13 @@ Sunday         0 commits  ░░░░░░░░░░░░░░░░░░
 <!-- WISDOM:START -->
 ### 📜 오늘의 사자성어
 
-<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-idiom.svg?v=f724773eb388" width="640" alt="절차탁마 (切磋琢磨): 학문과 덕행을 부지런히 갈고닦음." />
+<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-idiom.svg?v=a625f8f4c899" width="640" alt="수적천석 (水滴穿石): 작은 노력도 꾸준히 쌓이면 큰일을 이룸." />
 
 ### 🌿 오늘의 한국 속담
 
-<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-proverb.svg?v=c135fb9318cc" width="640" alt="돌다리도 두들겨 보고 건너라: 확실해 보여도 다시 살피고 신중히 행동하라." />
+<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-proverb.svg?v=ad1edde5d013" width="640" alt="구슬이 서 말이라도 꿰어야 보배: 좋은 재료도 잘 다듬고 활용해야 가치가 있다." />
 
-<sub>한국 시간 기준 매일 새로운 한마디 · 2026-11-30</sub>
+<sub>한국 시간 기준 매일 새로운 한마디 · 2026-12-02</sub>
 <!-- WISDOM:END -->
 
 <p align="center">
