@@ -137,7 +137,7 @@ Saturday       1 commits  █░░░░░░░░░░░░░░░░░
 Sunday         0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 ```
 
-<sub>Public commits · KST (UTC+9) · 36 commits · Updated 2026-12-08</sub>
+<sub>Public commits · KST (UTC+9) · 36 commits · Updated 2026-12-10</sub>
 
 <details>
 <summary>집계 기준</summary>
@@ -168,13 +168,13 @@ Sunday         0 commits  ░░░░░░░░░░░░░░░░░░
 <!-- WISDOM:START -->
 ### 📜 오늘의 사자성어
 
-<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-idiom.svg?v=655a075e30a2" width="640" alt="지행합일 (知行合一): 앎과 실천이 하나를 이룸." />
+<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-idiom.svg?v=accccd47f807" width="640" alt="일취월장 (日就月將): 날마다 달마다 꾸준히 나아지고 발전함." />
 
 ### 🌿 오늘의 한국 속담
 
-<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-proverb.svg?v=7357539c2748" width="640" alt="세 살 버릇 여든까지 간다: 어릴 때 익힌 습관은 오래도록 남는다." />
+<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-proverb.svg?v=a44520b8eb6e" width="640" alt="천 리 길도 한 걸음부터: 큰일도 작은 시작에서 이루어진다." />
 
-<sub>한국 시간 기준 매일 새로운 한마디 · 2026-12-08</sub>
+<sub>한국 시간 기준 매일 새로운 한마디 · 2026-12-10</sub>
 <!-- WISDOM:END -->
 
 <p align="center">
