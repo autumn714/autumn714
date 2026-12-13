@@ -74,6 +74,10 @@ def tile(tool, data):
     (OUT/(tool['id']+'.svg')).write_text(value,encoding='utf-8')
 
 def main():
+    readme=ROOT/'README.md'
+    source=readme.read_text(encoding='utf-8')
+    if '<!-- TECH_STACK:HIDDEN -->' in source:
+        raise SystemExit('Tech Stack is hidden. Run python scripts/restore_stack.py to restore the saved section first.')
     CACHE.mkdir(parents=True,exist_ok=True)
     OUT.mkdir(parents=True,exist_ok=True)
     manifest=json.loads((ROOT/'profile/stack.json').read_text(encoding='utf-8'))

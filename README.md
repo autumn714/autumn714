@@ -4,7 +4,6 @@
 
 <p>
   <a href="#about-me">About Me</a> ·
-  <a href="#tech-stack">Tech Stack</a> ·
   <a href="#github-stats">GitHub Stats</a> ·
   <a href="#selected-projects">Projects</a>
 </p>
@@ -23,91 +22,7 @@
 
 ---
 
-### Tech Stack
-
-<!-- STACK:START -->
-#### Languages
-
-<p>
-  <img src="./assets/stack/python.svg" width="68" height="71" alt="Python" title="Python" />
-  <img src="./assets/stack/c.svg" width="68" height="71" alt="C" title="C" />
-  <img src="./assets/stack/cplusplus.svg" width="68" height="71" alt="C++" title="C++" />
-  <img src="./assets/stack/csharp.svg" width="68" height="71" alt="C#" title="C#" />
-  <img src="./assets/stack/rust.svg" width="68" height="71" alt="Rust" title="Rust" />
-</p>
-
-#### LLM & Generative AI
-
-<p>
-  <img src="./assets/stack/hugging-face.svg" width="68" height="71" alt="Hugging Face" title="Hugging Face" />
-  <img src="./assets/stack/vllm.svg" width="68" height="71" alt="vLLM" title="vLLM" />
-  <img src="./assets/stack/langchain.svg" width="68" height="71" alt="LangChain" title="LangChain" />
-  <img src="./assets/stack/langgraph.svg" width="68" height="71" alt="LangGraph" title="LangGraph" />
-  <img src="./assets/stack/llamaindex.svg" width="68" height="71" alt="LlamaIndex" title="LlamaIndex" />
-  <img src="./assets/stack/ollama.svg" width="68" height="71" alt="Ollama" title="Ollama" />
-  <img src="./assets/stack/sentence-transformers.svg" width="68" height="71" alt="Sentence Transformers" title="Sentence Transformers" />
-</p>
-
-#### Machine Learning, Deep Learning & Computer Vision
-
-<p>
-  <img src="./assets/stack/scikit-learn.svg" width="68" height="71" alt="scikit-learn" title="scikit-learn" />
-  <img src="./assets/stack/xgboost.svg" width="68" height="71" alt="XGBoost" title="XGBoost" />
-  <img src="./assets/stack/lightgbm.svg" width="68" height="71" alt="LightGBM" title="LightGBM" />
-  <img src="./assets/stack/catboost.svg" width="68" height="71" alt="CatBoost" title="CatBoost" />
-  <img src="./assets/stack/optuna.svg" width="68" height="71" alt="Optuna" title="Optuna" />
-  <img src="./assets/stack/pytorch.svg" width="68" height="71" alt="PyTorch" title="PyTorch" />
-  <img src="./assets/stack/opencv.svg" width="68" height="71" alt="OpenCV" title="OpenCV" />
-  <img src="./assets/stack/cuda.svg" width="68" height="71" alt="CUDA" title="CUDA" />
-</p>
-
-#### Data Analysis & Pipelines
-
-<p>
-  <img src="./assets/stack/numpy.svg" width="68" height="71" alt="NumPy" title="NumPy" />
-  <img src="./assets/stack/pandas.svg" width="68" height="71" alt="pandas" title="pandas" />
-  <img src="./assets/stack/jupyter.svg" width="68" height="71" alt="Jupyter" title="Jupyter" />
-  <img src="./assets/stack/scipy.svg" width="68" height="71" alt="SciPy" title="SciPy" />
-  <img src="./assets/stack/polars.svg" width="68" height="71" alt="Polars" title="Polars" />
-  <img src="./assets/stack/apache-spark.svg" width="68" height="71" alt="Apache Spark" title="Apache Spark" />
-  <img src="./assets/stack/airflow.svg" width="68" height="71" alt="Airflow" title="Airflow" />
-  <img src="./assets/stack/dbt.svg" width="68" height="71" alt="dbt" title="dbt" />
-  <img src="./assets/stack/kafka.svg" width="68" height="71" alt="Kafka" title="Kafka" />
-</p>
-
-#### Databases, Warehouses & Vector Search
-
-<p>
-  <img src="./assets/stack/postgresql.svg" width="68" height="71" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="./assets/stack/mysql.svg" width="68" height="71" alt="MySQL" title="MySQL" />
-  <img src="./assets/stack/sqlite.svg" width="68" height="71" alt="SQLite" title="SQLite" />
-  <img src="./assets/stack/mongodb.svg" width="68" height="71" alt="MongoDB" title="MongoDB" />
-  <img src="./assets/stack/bigquery.svg" width="68" height="71" alt="BigQuery" title="BigQuery" />
-  <img src="./assets/stack/snowflake.svg" width="68" height="71" alt="Snowflake" title="Snowflake" />
-  <img src="./assets/stack/faiss.svg" width="68" height="71" alt="FAISS" title="FAISS" />
-  <img src="./assets/stack/qdrant.svg" width="68" height="71" alt="Qdrant" title="Qdrant" />
-  <img src="./assets/stack/milvus.svg" width="68" height="71" alt="Milvus" title="Milvus" />
-</p>
-
-#### Development, Deployment & Operations
-
-<p>
-  <img src="./assets/stack/fastapi.svg" width="68" height="71" alt="FastAPI" title="FastAPI" />
-  <img src="./assets/stack/docker.svg" width="68" height="71" alt="Docker" title="Docker" />
-  <img src="./assets/stack/git.svg" width="68" height="71" alt="Git" title="Git" />
-  <img src="./assets/stack/github-actions.svg" width="68" height="71" alt="GitHub Actions" title="GitHub Actions" />
-  <img src="./assets/stack/mlflow.svg" width="68" height="71" alt="MLflow" title="MLflow" />
-  <img src="./assets/stack/weights-and-biases.svg" width="68" height="71" alt="Weights &amp; Biases" title="Weights &amp; Biases" />
-  <img src="./assets/stack/aws.svg" width="68" height="71" alt="AWS" title="AWS" />
-  <img src="./assets/stack/gcp.svg" width="68" height="71" alt="GCP" title="GCP" />
-  <img src="./assets/stack/azure.svg" width="68" height="71" alt="Azure" title="Azure" />
-  <img src="./assets/stack/linux.svg" width="68" height="71" alt="Linux" title="Linux" />
-  <img src="./assets/stack/kubernetes.svg" width="68" height="71" alt="Kubernetes" title="Kubernetes" />
-</p>
-
-<!-- STACK:END -->
-
----
+<!-- TECH_STACK:HIDDEN -->
 
 ### GitHub Stats
 
