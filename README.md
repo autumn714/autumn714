@@ -34,25 +34,25 @@
 **🕒 Commits by Time of Day**
 
 ```text
-Morning        5 commits  ███░░░░░░░░░░░░░░░░░░░░░░  13.89 %
-Daytime       11 commits  ████████░░░░░░░░░░░░░░░░░  30.56 %
-Evening        6 commits  ████░░░░░░░░░░░░░░░░░░░░░  16.67 %
-Night         14 commits  ██████████░░░░░░░░░░░░░░░  38.89 %
+Morning        5 commits  ███░░░░░░░░░░░░░░░░░░░░░░  13.51 %
+Daytime       12 commits  ████████░░░░░░░░░░░░░░░░░  32.43 %
+Evening        6 commits  ████░░░░░░░░░░░░░░░░░░░░░  16.22 %
+Night         14 commits  █████████░░░░░░░░░░░░░░░░  37.84 %
 ```
 
 **📅 Commits by Day of Week**
 
 ```text
-Monday         4 commits  ███░░░░░░░░░░░░░░░░░░░░░░  11.11 %
-Tuesday       28 commits  ███████████████████░░░░░░  77.78 %
-Wednesday      2 commits  █░░░░░░░░░░░░░░░░░░░░░░░░   5.56 %
-Thursday       1 commits  █░░░░░░░░░░░░░░░░░░░░░░░░   2.78 %
+Monday         4 commits  ███░░░░░░░░░░░░░░░░░░░░░░  10.81 %
+Tuesday       28 commits  ███████████████████░░░░░░  75.68 %
+Wednesday      2 commits  █░░░░░░░░░░░░░░░░░░░░░░░░   5.41 %
+Thursday       1 commits  █░░░░░░░░░░░░░░░░░░░░░░░░   2.70 %
 Friday         0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
-Saturday       1 commits  █░░░░░░░░░░░░░░░░░░░░░░░░   2.78 %
-Sunday         0 commits  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
+Saturday       1 commits  █░░░░░░░░░░░░░░░░░░░░░░░░   2.70 %
+Sunday         1 commits  █░░░░░░░░░░░░░░░░░░░░░░░░   2.70 %
 ```
 
-<sub>Public commits · KST (UTC+9) · 36 commits · Updated 2026-12-13</sub>
+<sub>Public commits · KST (UTC+9) · 37 commits · Updated 2026-12-14</sub>
 
 <details>
 <summary>집계 기준</summary>
@@ -83,13 +83,13 @@ Sunday         0 commits  ░░░░░░░░░░░░░░░░░░
 <!-- WISDOM:START -->
 ### 📜 오늘의 사자성어
 
-<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-idiom.svg?v=51ec8b25928e" width="640" alt="우공이산 (愚公移山): 꾸준히 노력하면 큰일도 이룰 수 있음." />
+<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-idiom.svg?v=a625f8f4c899" width="640" alt="수적천석 (水滴穿石): 작은 노력도 꾸준히 쌓이면 큰일을 이룸." />
 
 ### 🌿 오늘의 한국 속담
 
-<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-proverb.svg?v=117a3a1c382a" width="640" alt="백지장도 맞들면 낫다: 쉬운 일도 함께 힘을 모으면 더 잘할 수 있다." />
+<img src="https://raw.githubusercontent.com/autumn714/autumn714/main/assets/daily-proverb.svg?v=ad1edde5d013" width="640" alt="구슬이 서 말이라도 꿰어야 보배: 좋은 재료도 잘 다듬고 활용해야 가치가 있다." />
 
-<sub>한국 시간 기준 매일 새로운 한마디 · 2026-12-13</sub>
+<sub>한국 시간 기준 매일 새로운 한마디 · 2026-12-14</sub>
 <!-- WISDOM:END -->
 
 <p align="center">
